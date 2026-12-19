@@ -55,7 +55,7 @@ Customer Churn Analysis using Machine Learning.
 ## 🤝 Let's Connect
 
 <p>
-  <a href="https://www.linkedin.com/in/tasleem-taj-158189434">
+  <a href="https://linkedin.com/in/tasleem-taj-158189434">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
   </a>
 </p>
